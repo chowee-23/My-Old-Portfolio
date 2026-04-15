@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+nav{
+    position: fixed;
+}
+.nav-item{
+    border: 2px solid #ffc107; 
+    margin: 0 3px; 
+    border-radius: 5px;
+}
+.nav-item:hover .nav-link{
+    box-shadow: 0 0 15px #ffc107;
+    background-color: #ffc107;
+    color: #000000 !important;
+    transition: 0.5s;
+}
+
+li a{
+    font-variant: small-caps;
+}
+.dropdown-menu .dropdown-item:hover {
+    background-color: #ffc107; 
+    color: #000000 !important;
+}
+/* .dropdown-menu .dropdown-item.active {
+    background-color: #031961; 
+    color: #ffc107 !important;
+} */
+.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+.my-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 193, 7%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
